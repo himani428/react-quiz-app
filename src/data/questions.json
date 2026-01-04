@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "question": "What does React primarily use to build UI?",
+    "options": ["Templates", "Components", "Modules", "Controllers"],
+    "answer": "Components"
+  },
+  {
+    "id": 2,
+    "question": "Which hook is used for state management?",
+    "options": ["useFetch", "useData", "useState", "useRouter"],
+    "answer": "useState"
+  },
+  {
+    "id": 3,
+    "question": "What is the Virtual DOM?",
+    "options": [
+      "A browser API",
+      "A copy of the real DOM",
+      "A database",
+      "A backend service"
+    ],
+    "answer": "A copy of the real DOM"
+  }
+]

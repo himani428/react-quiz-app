@@ -1,0 +1,14 @@
+[
+  {
+    "id": "react",
+    "title": "React Fundamentals",
+    "description": "Test your React basics",
+    "questions": "react-questions.json"
+  },
+  {
+    "id": "js",
+    "title": "JavaScript Core",
+    "description": "JS concepts and logic",
+    "questions": "js-questions.json"
+  }
+]
